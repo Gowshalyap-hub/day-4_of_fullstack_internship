@@ -1,0 +1,714 @@
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+  width: 100%;
+  min-height: 86px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(247, 248, 242, 0.96);
+  border-bottom: 1px solid #e8ebe2;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(15px);
+}
+
+/* LOGO */
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: #202820;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.logo-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #315b43;
+  color: white;
+  border-radius: 12px;
+  font-size: 22px;
+}
+
+.logo-dot {
+  color: #789c73;
+}
+
+/* NAV LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #697368;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+  padding: 12px 0;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #315b43;
+}
+
+.nav-links a.active {
+  color: #315b43;
+}
+
+.nav-links a.active::after {
+  content: '';
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #789c73;
+  border-radius: 5px;
+}
+
+/* LOGIN BUTTON */
+
+.nav-login {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 23px;
+  background: #315b43;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.nav-login:hover {
+  background: #203e2e;
+  transform: translateY(-2px);
+}
+
+.nav-login span {
+  font-size: 17px;
+}
+
+/* =================================
+   HOME PAGE
+================================= */
+
+.hero {
+  width: 100%;
+  max-width: 1450px;
+  margin: auto;
+  padding: 85px 8% 65px;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 70px;
+  overflow: hidden;
+}
+
+.hero-copy {
+  max-width: 650px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: #668b68;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 28px;
+}
+
+.hero h1,
+.page-hero h1,
+.center-heading h1,
+.syllabus h1 {
+  font-size: clamp(43px, 5.2vw, 78px);
+  line-height: 1.12;
+  letter-spacing: -4px;
+  font-weight: 800;
+  color: #202820;
+}
+
+.hero h1 em,
+.page-hero h1 em,
+.center-heading h1 em,
+.syllabus h1 em,
+.section h2 em,
+.cta h2 em,
+.login h1 em,
+.login-image h2 em {
+  font-family: 'Playfair Display', serif;
+  color: #789c73;
+  font-weight: 600;
+}
+
+.hero-copy p,
+.page-hero p,
+.syllabus-top p {
+  color: #788076;
+  font-size: 16px;
+  line-height: 2;
+  margin: 28px 0 35px;
+}
+
+.hero-image {
+  position: relative;
+  width: 100%;
+  height: 550px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 48% 48% 0 0;
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-block;
+  padding: 18px 26px;
+  border-radius: 5px;
+  background: #315b43;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #203e2e;
+  transform: translateY(-3px);
+}
+
+.light-btn {
+  background: #f7f8f2;
+  color: #315b43;
+}
+
+.light-btn:hover {
+  background: white;
+}
+
+/* =================================
+   GENERAL SECTIONS
+================================= */
+
+.section {
+  padding: 85px 10%;
+  text-align: center;
+}
+
+.section h2,
+.cta h2,
+.outline h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  margin-bottom: 25px;
+  letter-spacing: -1.5px;
+}
+
+.section > p {
+  max-width: 750px;
+  margin: 0 auto 45px;
+  color: #788076;
+  line-height: 1.9;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 45px;
+  text-align: left;
+}
+
+.features article {
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #e9ece4;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.features article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(30, 60, 40, 0.08);
+}
+
+.features h3 {
+  color: #315b43;
+  margin-bottom: 13px;
+}
+
+.features p {
+  color: #788076;
+  line-height: 1.8;
+}
+
+/* CTA */
+
+.cta {
+  background: #315b43;
+  padding: 75px 10%;
+  text-align: center;
+  color: white;
+}
+
+.cta h2 {
+  color: white;
+}
+
+/* =================================
+   ABOUT PAGE
+================================= */
+
+.page-hero {
+  padding: 85px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.page-hero img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 180px 180px 10px 10px;
+}
+
+/* =================================
+   COURSES PAGE
+================================= */
+
+.catalog {
+  padding: 75px 9%;
+}
+
+.center-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.center-heading h1 {
+  font-size: 58px;
+}
+
+.center-heading p {
+  color: #788076;
+  margin-top: 18px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-bottom: 40px;
+}
+
+.filters button {
+  padding: 11px 20px;
+  border: 1px solid #dfe5da;
+  border-radius: 30px;
+  background: transparent;
+  color: #59675a;
+  transition: 0.3s;
+}
+
+.filters button:hover,
+.filters button.selected {
+  background: #315b43;
+  color: white;
+  border-color: #315b43;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.course-card {
+  overflow: hidden;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e8ebe3;
+  transition: 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(30, 60, 40, 0.1);
+}
+
+.course-img {
+  height: 210px;
+  position: relative;
+}
+
+.course-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.course-img span {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: #f7f8f2;
+  color: #315b43;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.card-body {
+  padding: 25px;
+}
+
+.card-body small {
+  color: #789c73;
+  font-weight: 700;
+}
+
+.card-body h3 {
+  font-size: 19px;
+  margin: 15px 0 22px;
+}
+
+.card-body a {
+  color: #315b43;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* =================================
+   SYLLABUS PAGE
+================================= */
+
+.syllabus {
+  padding: 75px 10%;
+}
+
+.syllabus-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.syllabus-top img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.outline {
+  max-width: 850px;
+  margin: 85px auto;
+}
+
+.unit {
+  border-bottom: 1px solid #dfe5da;
+}
+
+.unit button {
+  width: 100%;
+  padding: 25px 10px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: none;
+  border: none;
+  text-align: left;
+  color: #263329;
+}
+
+.unit button b {
+  color: #789c73;
+}
+
+.unit button strong {
+  flex: 1;
+  font-size: 16px;
+}
+
+.unit button span {
+  font-size: 22px;
+  color: #315b43;
+}
+
+.unit ol {
+  padding: 0 20px 25px 65px;
+  color: #788076;
+  line-height: 2.5;
+}
+
+/* =================================
+   LOGIN PAGE
+================================= */
+
+.login {
+  min-height: calc(100vh - 86px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.login-image {
+  position: relative;
+  min-height: 650px;
+}
+
+.login-image img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  object-fit: cover;
+}
+
+.login-image > div {
+  position: absolute;
+  bottom: 55px;
+  left: 45px;
+  right: 45px;
+  padding: 30px;
+  background: rgba(20, 35, 25, 0.75);
+  color: white;
+  border-radius: 12px;
+}
+
+.login-image h2 {
+  font-size: 35px;
+}
+
+.login-image p {
+  margin-top: 15px;
+}
+
+.login-panel {
+  display: grid;
+  place-items: center;
+  padding: 45px;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 430px;
+}
+
+.login-box h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.login-box > p {
+  color: #788076;
+  margin-bottom: 35px;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-box label {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.login-box input {
+  padding: 16px;
+  border: 1px solid #dfe5da;
+  background: white;
+  border-radius: 6px;
+  outline: none;
+  margin-bottom: 12px;
+}
+
+.login-box input:focus {
+  border-color: #315b43;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.notice {
+  color: #315b43;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 30px;
+  color: #788076;
+  font-size: 13px;
+}
+
+.signup a {
+  color: #315b43;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 4%;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .hero {
+    gap: 30px;
+    padding: 65px 5%;
+  }
+
+  .hero-image {
+    height: 400px;
+  }
+
+  .features,
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    min-height: 75px;
+    padding: 12px 5%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav-logo {
+    font-size: 21px;
+  }
+
+  .nav-links {
+    width: 100%;
+    order: 3;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .nav-login {
+    padding: 11px 15px;
+    font-size: 12px;
+  }
+
+  .hero,
+  .page-hero,
+  .syllabus-top,
+  .login {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 55px 6%;
+  }
+
+  .hero h1,
+  .page-hero h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .hero-image {
+    height: 350px;
+  }
+
+  .features,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .page-hero,
+  .syllabus,
+  .catalog {
+    padding: 55px 6%;
+  }
+
+  .page-hero img {
+    height: 330px;
+  }
+
+  .login-image {
+    min-height: 350px;
+  }
+
+  .login-panel {
+    padding: 45px 7%;
+  }
+
+  .login-box h1 {
+    font-size: 34px;
+  }
+
+  .center-heading h1 {
+    font-size: 43px;
+  }
+
+  .section {
+    padding: 60px 7%;
+  }
+
+  .unit button {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 370px) {
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  .nav-logo {
+    font-size: 18px;
+  }
+
+  .nav-login {
+    padding: 9px 11px;
+  }
+}
